@@ -1,10 +1,10 @@
 import React from 'react';
 import projectImg1 from '../assets/project.svg';
-import projectImg2 from '../assets/campusloop.PNG';
-import projectImg3 from '../assets/blog.PNG';
-import projectImg4 from '../assets/smartenroll.PNG';
-import projectImg5 from '../assets/stocksync.PNG';
-import projectImg6 from '../assets/taskflow.PNG';
+import projectImg2 from '../assets/campusloop.png';
+import projectImg3 from '../assets/blog.png';
+import projectImg4 from '../assets/smartenroll.png';
+import projectImg5 from '../assets/stocksync.png';
+import projectImg6 from '../assets/taskflow.png';
 
 const Projects = () => {
   const projectList = [
@@ -56,7 +56,7 @@ const Projects = () => {
     {
       title: 'StockSync',
       description:
-        'An inventory synchronization platform designed to monitor stock levels and update data dynamically for optimized supply chain management.',
+        'Full-stack Laravel 12, Inertia & React 19 inventory, POS, requisition, and free-supplies management system with RBAC, real-time Reverb updates, and Docker deployment.',
       techStack: ['Full-Stack', 'API Integration'],
       githubRepo: 'https://github.com/phpMyYang/stocksync',
       liveDemo: '#',
